@@ -10,7 +10,7 @@ precedingComponents:
 followingComponents:
 webUrl: 'https://github.com/appcircleio/appcircle-publish-send-to-appgallery'
 repoUrl: 'https://github.com/appcircleio/appcircle-publish-send-to-appgallery.git'
-commit: 156421a
+commit: e1bd65d
 inputs:
 - key: "AC_HUAWEI_APP_ID"
   defaultValue: "$AC_HUAWEI_APP_ID"
